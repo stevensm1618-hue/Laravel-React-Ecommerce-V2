@@ -23,7 +23,7 @@ Make sure you have the proper development environment set up before proceeding.
 
 1. **Download the project** (or clone it using GIT)
    ```sh
-   git clone https://github.com/DocMX/laravel-react-ecommerce.git
+   git clone https://github.com/stevensm1618-hue/Laravel-React-Ecommerce-V2.git
    cd laravel-react-ecommerce
    ```
 2. **Copy the environment file and configure database credentials**
